@@ -8,6 +8,7 @@ import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
+import OWAPage from "@/pages/OWAPage";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
+            <Route path="/owa" element={<OWAPage />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           </Routes>
           <Footer />

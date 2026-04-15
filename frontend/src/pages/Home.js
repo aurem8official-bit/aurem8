@@ -1,15 +1,17 @@
 import { ArrowRight, Crown, Key, TrendingUp, Check, Globe, Shield, Building, Zap, Award } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useLang } from '@/context/LangContext';
 import Newsletter from '@/components/Newsletter';
 
 const Home = () => {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   return (
     <div className="min-h-screen bg-white">
       {/* Hero */}
       <section className="relative min-h-screen flex items-center overflow-hidden" data-testid="hero-section">
         <div className="absolute inset-0 bg-[#FDFBF7]"></div>
-        <div className="absolute right-0 top-0 w-1/2 h-full opacity-20" style={{backgroundImage: "url('https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/a6d00fda885470d78bd3641127654193ef904be0577e641d980d5914c958f3b8.png')", backgroundSize: 'cover', backgroundPosition: 'center'}}></div>
+        <div className="absolute right-0 top-0 w-1/2 h-full opacity-40" style={{backgroundImage: "url('https://images.unsplash.com/photo-1670934166570-1831b0b9a4ca?w=1200&q=80')", backgroundSize: 'cover', backgroundPosition: 'center'}}></div>
+        <div className="absolute right-0 top-0 w-1/2 h-full bg-gradient-to-r from-[#FDFBF7] to-transparent"></div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 lg:px-24 w-full">
           <div className="max-w-2xl pt-32 pb-24">
             <p className="text-xs sm:text-sm uppercase tracking-[0.2em] font-medium text-[#C19B76] font-['Outfit',sans-serif] mb-6">{t.hero.overline}</p>
@@ -92,6 +94,9 @@ const Home = () => {
                   <ul className="space-y-2 mb-8">{t.products.owa.items.map((item, i) => (<li key={i} className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]"><Check className="w-4 h-4 text-[#C19B76] flex-shrink-0" strokeWidth={1.5} />{item}</li>))}</ul>
                   <div className="mb-6"><span className="text-4xl font-['Playfair_Display',serif] text-[#0A0A0A]">597€</span></div>
                   <a href="https://aurem8.tentary.com/p/HcLtjE" target="_blank" rel="noopener noreferrer" className="inline-flex w-full justify-center bg-[#0A0A0A] text-white rounded-full px-8 py-3.5 font-medium font-['Outfit',sans-serif] hover:bg-[#27272A] transition-colors text-sm items-center gap-2" data-testid="cta-owa">{t.products.owa.cta}<ArrowRight className="w-4 h-4" strokeWidth={1.5} /></a>
+                  <Link to="/owa" className="inline-flex w-full justify-center text-[#C19B76] hover:text-[#A6825B] text-sm font-['Outfit',sans-serif] font-medium mt-3 transition-colors" data-testid="owa-details-link">
+                    {lang === 'tr' ? 'Detaylari Gor' : lang === 'de' ? 'Details Ansehen' : 'View Details'} <ArrowRight className="w-4 h-4 ml-1" strokeWidth={1.5} />
+                  </Link>
                 </div>
                 <div className="hidden md:block bg-[#F4F4F5]"><img src="https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/997ee5e3fd198650c452f36196f4543f336e581a34b60e16502ffb9f30ea8b87.png" alt="OWA" className="w-full h-full object-cover" /></div>
               </div>
