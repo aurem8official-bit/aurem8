@@ -1,148 +1,138 @@
 {
-  "project_context": {
-    "domain": "Digital Wealth & Education Platform",
-    "theme": "Dark",
-    "archetype": "5 (Jewel & Luxury)",
-    "tone": "Authoritative, Premium, Cinematic, Mysterious, High-end",
-    "target_audience": "Entrepreneurs, content creators, and freelancers seeking financial sovereignty and global digital wealth",
-    "brand_name": "AUREM8"
-  },
-  "color_system": {
+  "theme": "Modern Editorial High-Contrast Light",
+  "archetype": "Archetype 4 (Swiss & High-Contrast) + Archetype 5 (Jewel & Luxury Light Variant)",
+  "design_philosophy": "Elegant minimalism ('Apple-style') with a premium luxury touch. Focus on generous white space, sophisticated typography, high-contrast crisp text on off-white/pure white backgrounds, and subtle warm/gold accents. Avoid stark emptiness; use subtle textures, soft ambient shadows, and macro photography to create a premium feel.",
+  "colors": {
     "background": {
-      "base": "#030305",
-      "surface": "#08080A",
-      "surface_elevated": "#0F0F14",
-      "glass": "rgba(255, 255, 255, 0.03)"
+      "primary": "#FFFFFF",
+      "secondary": "#FAFAFA",
+      "tertiary": "#F4F4F5",
+      "accent_warm": "#FDFBF7"
     },
     "text": {
-      "primary": "#F8F9FA",
-      "secondary": "#A0AAB2",
-      "muted": "#60606B",
-      "accent": "#E8D399"
+      "primary": "#0A0A0A",
+      "secondary": "#52525B",
+      "muted": "#A1A1AA",
+      "inverse": "#FFFFFF"
+    },
+    "border": {
+      "light": "rgba(10, 10, 10, 0.05)",
+      "medium": "rgba(10, 10, 10, 0.1)",
+      "dark": "#E4E4E7"
     },
     "brand": {
-      "primary": "#D4AF37",
-      "primary_hover": "#E8D399",
-      "secondary": "#1A1A24",
-      "accent": "#C5A059"
-    },
-    "borders": {
-      "default": "rgba(255, 255, 255, 0.08)",
-      "hover": "rgba(212, 175, 55, 0.3)",
-      "focus": "rgba(212, 175, 55, 0.6)"
-    },
-    "gradients": {
-      "hero_overlay": "linear-gradient(to right, rgba(3, 3, 5, 0.9), rgba(3, 3, 5, 0.5), transparent)",
-      "gold_text": "linear-gradient(135deg, #F9F1D8 0%, #D4AF37 50%, #A68521 100%)",
-      "card_hover": "linear-gradient(180deg, rgba(212,175,55,0.05) 0%, transparent 100%)"
+      "primary": "#0A0A0A",
+      "gold_accent": "#C19B76",
+      "gold_accent_hover": "#A6825B"
     }
   },
-  "typography_system": {
+  "typography": {
     "fonts": {
-      "heading": "Cormorant Garamond, serif",
-      "body": "Outfit, sans-serif",
-      "mono": "JetBrains Mono, monospace"
+      "headings": "Playfair Display",
+      "body": "Manrope",
+      "subheadings_and_ui": "Outfit",
+      "install_command": "Use Google Fonts link for Playfair Display, Manrope, and Outfit"
     },
-    "scales": {
-      "h1": "text-5xl md:text-6xl lg:text-7xl tracking-tighter leading-none font-light",
-      "h2": "text-4xl md:text-5xl tracking-tight leading-tight font-medium",
-      "h3": "text-2xl md:text-3xl tracking-tight leading-snug font-normal",
-      "h4": "text-xl md:text-2xl tracking-tight font-medium",
-      "body_large": "text-lg md:text-xl leading-relaxed font-light text-[#A0AAB2]",
-      "body": "text-base leading-relaxed font-light text-[#A0AAB2]",
-      "overline": "text-xs tracking-[0.2em] uppercase font-medium text-[#D4AF37]"
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl font-light tracking-tight leading-none text-[#0A0A0A]",
+      "h2": "text-4xl sm:text-5xl font-light tracking-tight leading-tight text-[#0A0A0A]",
+      "h3": "text-2xl sm:text-3xl font-medium tracking-tight text-[#0A0A0A]",
+      "h4": "text-lg sm:text-xl font-medium text-[#0A0A0A]",
+      "body": "text-base sm:text-lg font-light leading-relaxed text-[#52525B]",
+      "overline": "text-xs sm:text-sm uppercase tracking-[0.2em] font-medium text-[#C19B76]"
     }
   },
   "spacing_and_layout": {
-    "section_padding": "py-24 md:py-32",
     "container_padding": "px-6 md:px-12 lg:px-24",
-    "grid_gap": "gap-8 md:gap-12",
-    "border_radius": {
-      "none": "rounded-none",
-      "sm": "rounded-sm",
-      "md": "rounded-md",
-      "lg": "rounded-lg",
-      "xl": "rounded-xl"
+    "section_spacing": "py-24 md:py-32",
+    "gap_system": {
+      "tight": "gap-4",
+      "standard": "gap-8",
+      "loose": "gap-16"
     },
-    "card_padding": "p-8 md:p-12",
-    "bento_grid": {
-      "container": "grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8",
-      "hero_span": "col-span-1 md:col-span-8 row-span-2",
-      "standard_span": "col-span-1 md:col-span-4",
-      "tall_span": "col-span-1 md:col-span-4 row-span-2"
-    }
+    "grid_strategy": "Mobile-first standard flow. On desktop, use bento-style asymmetrical grids (e.g., 12-column with 4-col and 8-col spans) for product showcases to avoid boring symmetry.",
+    "border_radius": "rounded-2xl for large cards, rounded-full for buttons and pills to match Apple-like clean aesthetics."
   },
-  "surface_strategies": {
-    "header": {
-      "style": "Crystal Glass",
-      "classes": "backdrop-blur-xl bg-[#030305]/60 border-b border-white/5 shadow-[0_8px_32px_rgba(0,0,0,0.4)]"
+  "surfaces_and_components": {
+    "cards": {
+      "base": "bg-white border border-black/5 rounded-2xl overflow-hidden",
+      "hover": "hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 ease-out"
     },
-    "bento_cards": {
-      "style": "Glassmorphism / Neumorphism Hybrid",
-      "classes": "bg-[#ffffff]/[0.02] backdrop-blur-md border border-white/10 hover:border-[#D4AF37]/40 transition-all duration-500 shadow-2xl relative overflow-hidden"
+    "glassmorphism": {
+      "header": "backdrop-blur-xl bg-white/70 border-b border-black/5"
     },
     "buttons": {
-      "primary": "bg-[#D4AF37] text-black font-medium tracking-wide hover:bg-[#E8D399] transition-colors rounded-none px-8 py-4 uppercase text-sm",
-      "secondary": "bg-transparent border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/10 transition-colors rounded-none px-8 py-4 uppercase text-sm tracking-wide",
-      "ghost": "bg-transparent text-white hover:text-[#D4AF37] transition-colors px-6 py-3 uppercase text-sm tracking-widest"
+      "primary": "bg-[#0A0A0A] text-white rounded-full px-8 py-4 font-medium hover:bg-[#27272A] transition-colors flex items-center justify-center gap-2",
+      "secondary": "bg-white text-[#0A0A0A] border border-black/10 rounded-full px-8 py-4 font-medium hover:bg-black/5 transition-colors flex items-center justify-center gap-2",
+      "accent": "bg-[#C19B76] text-white rounded-full px-8 py-4 font-medium hover:bg-[#A6825B] transition-colors"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width 1.5 for a delicate, refined look."
     }
   },
-  "media_assets": {
+  "media": {
     "hero_background": {
-      "url": "https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/977f6b14e3dd773c81007d269e59f82acc15c64a99e8157d6bc7d316782878e9.png",
-      "description": "Abstract 3D luxury geometric shapes with dark midnight blue and gold accents, used as full-screen background for Hero.",
-      "category": "hero_bg"
+      "url": "https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/a6d00fda885470d78bd3641127654193ef904be0577e641d980d5914c958f3b8.png",
+      "description": "Ultra minimalist abstract 3D geometric shapes in pure white, studio lighting. Use as a subtle background layer in the hero or vision section with a white/transparent overlay to ensure text readability."
     },
-    "founder_portrait": {
-      "url": "https://images.unsplash.com/photo-1771072428365-f0f97d0d25b7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzcyUyMHdvbWFuJTIwcG9ydHJhaXQlMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzYxNzYwMjV8MA&ixlib=rb-4.1.0&q=85",
-      "description": "Portrait of a stylish business woman in a dark luxury setting, representing the Founder (Nihal Yayla).",
-      "category": "founder_image"
+    "founder_photo": {
+      "url": "https://customer-assets.emergentagent.com/job_lang-assist-2/artifacts/znpynlsl_N%C4%B0HAL%20RES%C4%B0M%20LOGO%20%C5%9EEFFAF.png",
+      "description": "Nihal Yayla (Founder). Use in the About/Director section, preferably with a soft neutral background or overlapping a clean white card."
     },
-    "product_mockups": {
-      "course_platform": {
-        "url": "https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/c5f1d9feb0bce738c59b22e2a2213d0fc901187b3700d3cbe84321fe86e581d1.png",
-        "description": "Clean minimalist digital product mockup with floating glass UI screens, glowing gold edges.",
-        "category": "owa_product_image"
-      },
-      "ugc_mastery": {
-        "url": "https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/d6385ae3263abc31ce8fef280ce24982ce33e869b267cab33c01c42b258e0f8a.png",
-        "description": "High-end content creator setup concept, modern smartphone with ring light, midnight blue and gold glow.",
-        "category": "ugc_product_image"
-      }
+    "product_mockup": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/997ee5e3fd198650c452f36196f4543f336e581a34b60e16502ffb9f30ea8b87.png",
+      "description": "Aesthetic flat lay of modern digital devices on a clean white table. Use for the OWA Academy or UGC Mastery product visualization."
     },
-    "background_textures": {
-      "london_vibe": {
-        "url": "https://images.unsplash.com/photo-1683023635325-25312d10ccfb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBsb25kb24lMjBhcmNoaXRlY3R1cmUlMjBkYXJrfGVufDB8fHx8MTc3NjE3NjA0NXww&ixlib=rb-4.1.0&q=85",
-        "description": "Dark, moody view of London architecture at night to represent the global/London-based vision.",
-        "category": "vision_section_bg"
-      },
-      "gold_lines": {
-        "url": "https://images.unsplash.com/photo-1761437855740-c894da924d79?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjBnb2xkJTIwbHV4dXJ5JTIwdGV4dHVyZXxlbnwwfHx8fDE3NzYxNzYwNDV8MA&ixlib=rb-4.1.0&q=85",
-        "description": "Abstract metallic gold lines against black background, used for subtle texture overlays in pricing or footer.",
-        "category": "texture_overlay"
-      }
+    "office_aesthetic": {
+      "url": "https://images.unsplash.com/photo-1774853107769-c80031c15220?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwY2xlYW4lMjBicmlnaHQlMjB3b3Jrc3BhY2UlMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzc2MjUxMTQ0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Clean, bright modern workspace. Use as ambient visual in the Vision/Mission or Contact section."
     }
   },
-  "motion_and_interactions": {
-    "scrolling": "Use lenis for smooth momentum scrolling to achieve a premium cinematic feel.",
-    "hover_states": "All interactive cards must use a subtle glow and translate-y effect (-translate-y-1) on hover. Borders transition to gold.",
-    "entrance_animations": "Staggered fade-up and slight scale-in (0.95 to 1) using framer-motion for bento grids.",
-    "marquee": "Use a slow organic marquee for social proof or brand values ('GLOBAL WEALTH • FINANCIAL SOVEREIGNTY • DIGITAL EMPIRE')."
-  },
-  "accessibility_and_testing": {
-    "contrast": "Ensure all text meets minimum APCA/WCAG ratios. Dark themes require bright/muted text rather than pure dark grey.",
-    "testing_attributes": "All CTA buttons, navigation links, and pricing cards MUST include data-testid (e.g., data-testid='hero-cta', data-testid='pricing-owa-card')."
+  "sections": [
+    {
+      "name": "Header / Navigation",
+      "details": "Sticky header with glassmorphism (backdrop-blur-xl bg-white/70). Logo (AUREM8), Links: Home, Shop, About, Contact. CTA button 'Start Now' linking to Free Guide."
+    },
+    {
+      "name": "Hero Section",
+      "details": "High visual impact. Left aligned massive H1 'THE KEY TO YOUR DIGITAL EMPIRE'. Subtle overline 'SEAL YOUR SUCCESS'. Buttons: 'Explore Academy' and 'Get Free Guide'. Background: use 'hero_background' media with a white gradient fade to text. Add subtle floating geometric visual elements if using framer-motion."
+    },
+    {
+      "name": "Vision & Mission / Logo Strip",
+      "details": "Minimalist typography block explaining 'Financial Sovereignty' and the digital empire vision. Extremely clean, lots of negative space. Use Outfit font."
+    },
+    {
+      "name": "Products & Programs (Bento Grid)",
+      "details": "Bento Grid Layout mode A. 3 Cards. 1: Free Starter Guide (0€) - col-span-12 md:col-span-4. 2: OWA Wealth Academy (597€) - col-span-12 md:col-span-8, feature the 'product_mockup' image. 3: UGC Mastery Training - full width row below. Each card should have a clear CTA linking to the respective Tentary URL."
+    },
+    {
+      "name": "Pricing / Comparison",
+      "details": "Compare Starter (0€) vs OWA (597€). Use pure clean HTML tables or grid comparisons with subtle 1px borders and checkmark icons."
+    },
+    {
+      "name": "About the Founder",
+      "details": "Split layout. Left: Large 'founder_photo' with a soft grey rounded container behind it. Right: Story of Nihal Yayla, building a legacy, and empowering creators."
+    },
+    {
+      "name": "Contact & Footer",
+      "details": "Dark mode flip for the footer to anchor the page, OR keep it ultra-light. Let's keep it ultra-light. Links: Instagram (@aurem_8), Email (info@aurem8.com), Office Maps link, Privacy Policy. Large 'AUREM8' text as a graphic element."
+    }
+  ],
+  "links_to_integrate": {
+    "shop": "https://aurem8.tentary.com/",
+    "free_guide": "https://aurem8.tentary.com/p/vXaT1E",
+    "owa": "https://aurem8.tentary.com/p/HcLtjE",
+    "ugc": "https://aurem8.tentary.com/p/ZiLqnQ",
+    "instagram": "https://www.instagram.com/aurem_8/",
+    "email": "mailto:info@aurem8.com"
   },
   "instructions_to_main_agent": [
-    "1. Initialize a strictly dark theme app using the provided colors. No light mode toggle needed; this is a pure Jewel & Luxury dark aesthetic.",
-    "2. Use 'Cormorant Garamond' for all large display headings, and 'Outfit' for body text, overlines, and UI labels.",
-    "3. Hero Section: Full viewport height (min-h-screen). Use 'hero_background' image with an overlay of 'bg-black/60' ensuring text contrast. Headline: 'THE KEY TO YOUR DIGITAL EMPIRE'. CTA: 'GET MY FREE GUIDE'.",
-    "4. The Director Section: A 2-column or asymmetrical layout featuring the 'founder_portrait'. Incorporate the text about Nihal Yayla transitioning from a Hair Meister to a Digital Empire Director.",
-    "5. The Signature Collection (Products): Use a Tetris Bento Grid to display the 3 products. 'Free Starter Guide' (0€), 'OWA' (597€), and 'UGC Mastery'. Use the provided mockups ('course_platform' and 'ugc_mastery'). Cards should have crystal glassmorphism styles and sharp or slightly rounded corners (rounded-none or max rounded-md).",
-    "6. Vision Section: Full-width parallax or static dark section with 'london_vibe' background and a heavy black overlay. Feature the quote: 'YOUR DIGITAL FREEDOM, SEALED GLOBALLY.'",
-    "7. Pricing Section: Side-by-side comparison of 'The Starter Blueprint (0€)' and 'OWA Wealth Academy (597€)'. High contrast 'Tracing Beam' or glowing border on the premium 597€ card.",
-    "8. DO NOT center-align all text. Use left-alignment for body paragraphs and product cards to maintain a structured, editorial look.",
-    "9. Use Lucide-react for luxury-appropriate fine-line icons (e.g., Crown, Globe, Key, Shield).",
-    "10. Do not use generic Shadcn default styles. Override border-radius, add gold accent borders, and utilize the transparent backgrounds instructed above."
+    "Do NOT use 'Inter' or generic sans fonts for headings. Use Playfair Display.",
+    "Do not use dark backgrounds for main sections. Stick to the light/white premium theme.",
+    "Implement the provided media URLs directly. Do not use placeholders.",
+    "Use generous padding (py-24 or py-32) for sections.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Integrate Shadcn components carefully, stripping aggressive borders to match the minimalist Apple-like aesthetic."
   ]
 }

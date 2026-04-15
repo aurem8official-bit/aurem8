@@ -72,7 +72,7 @@ const Home = () => {
             
             <div className="order-1 md:order-2">
               <img 
-                src="https://images.unsplash.com/photo-1771072428365-f0f97d0d25b7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzcyUyMHdvbWFuJTIwcG9ydHJhaXQlMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzYxNzYwMjV8MA&ixlib=rb-4.1.0&q=85"
+                src="https://customer-assets.emergentagent.com/job_lang-assist-2/artifacts/znpynlsl_N%C4%B0HAL%20RES%C4%B0M%20LOGO%20%C5%9EEFFAF.png"
                 alt="Nihal Yayla"
                 className="w-full h-auto object-cover rounded-lg border border-white/10"
                 data-testid="founder-image"
