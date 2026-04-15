@@ -1,342 +1,376 @@
-import { Crown, Globe, Key, Shield, TrendingUp, Users } from 'lucide-react';
+import { ArrowRight, Crown, Key, TrendingUp, Check, Globe, Shield } from 'lucide-react';
 
 const Home = () => {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-white">
       {/* Hero Section */}
       <section 
-        className="relative min-h-screen flex items-center justify-center overflow-hidden"
-        style={{
-          backgroundImage: "url('https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/977f6b14e3dd773c81007d269e59f82acc15c64a99e8157d6bc7d316782878e9.png')",
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-        }}
+        className="relative min-h-screen flex items-center overflow-hidden"
         data-testid="hero-section"
       >
-        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 bg-[#FDFBF7]"></div>
+        <div 
+          className="absolute right-0 top-0 w-1/2 h-full opacity-20"
+          style={{
+            backgroundImage: "url('https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/a6d00fda885470d78bd3641127654193ef904be0577e641d980d5914c958f3b8.png')",
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+          }}
+        ></div>
         
-        <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 lg:px-24 text-center">
-          <div className="inline-block mb-6">
-            <span className="text-xs tracking-[0.2em] uppercase font-medium text-[#D4AF37]">
-              Digital Empire Awaits
-            </span>
+        <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 lg:px-24 w-full">
+          <div className="max-w-2xl pt-32 pb-24">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.2em] font-medium text-[#C19B76] font-['Outfit',sans-serif] mb-6">
+              Seal Your Success
+            </p>
+            
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-light tracking-tight leading-none text-[#0A0A0A] mb-8">
+              The Key to Your
+              <br />
+              <span className="italic">Digital Empire</span>
+            </h1>
+            
+            <p className="text-base sm:text-lg font-light leading-relaxed text-[#52525B] font-['Manrope',sans-serif] mb-10 max-w-lg">
+              From a Hair Meister to a Digital Empire Director. Build your global wealth and seal your financial sovereignty with AUREM8 LTD.
+            </p>
+            
+            <div className="flex flex-wrap gap-4">
+              <a 
+                href="https://aurem8.tentary.com/p/HcLtjE"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-[#0A0A0A] text-white rounded-full px-8 py-4 font-medium font-['Outfit',sans-serif] hover:bg-[#27272A] transition-colors flex items-center gap-2 text-sm"
+                data-testid="hero-cta-primary"
+              >
+                Explore Academy
+                <ArrowRight className="w-4 h-4" strokeWidth={1.5} />
+              </a>
+              <a 
+                href="https://aurem8.tentary.com/p/vXaT1E"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white text-[#0A0A0A] border border-black/10 rounded-full px-8 py-4 font-medium font-['Outfit',sans-serif] hover:bg-black/5 transition-colors text-sm"
+                data-testid="hero-cta-secondary"
+              >
+                Get Free Guide
+              </a>
+            </div>
           </div>
-          
-          <h1 className="text-5xl md:text-6xl lg:text-7xl tracking-tighter leading-none font-light text-white mb-6">
-            THE KEY TO YOUR
-            <br />
-            <span className="bg-gradient-to-r from-[#F9F1D8] via-[#D4AF37] to-[#A68521] bg-clip-text text-transparent">
-              DIGITAL EMPIRE
-            </span>
-          </h1>
-          
-          <p className="text-lg md:text-xl leading-relaxed font-light text-[#A0AAB2] max-w-3xl mx-auto mb-10">
-            From a Hair Meister to a Digital Empire Director. Build your global wealth and seal your financial sovereignty with AUREM8 LTD.
+        </div>
+      </section>
+
+      {/* Vision Strip */}
+      <section className="py-16 bg-white border-y border-black/5" data-testid="vision-strip">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 text-center">
+          <p className="text-xl sm:text-2xl font-light text-[#0A0A0A] font-['Playfair_Display',serif] italic">
+            "Your Digital Freedom, Sealed Globally."
           </p>
-          
-          <a 
-            href="https://aurem8.tentary.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-[#D4AF37] text-black font-medium tracking-wide hover:bg-[#E8D399] transition-colors px-8 py-4 uppercase text-sm"
-            data-testid="hero-cta"
-          >
-            Get My Free Guide
-          </a>
+          <p className="text-sm font-['Outfit',sans-serif] text-[#A1A1AA] mt-3">
+            Nihal Yayla &mdash; Director, AUREM8 LTD, London
+          </p>
         </div>
       </section>
 
       {/* The Director Section */}
-      <section className="py-24 md:py-32 bg-[#030305]" data-testid="director-section">
+      <section className="py-24 md:py-32 bg-white" data-testid="director-section">
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="order-2 md:order-1">
-              <div className="inline-block mb-4">
-                <span className="text-xs tracking-[0.2em] uppercase font-medium text-[#D4AF37]">
-                  The Visionary
-                </span>
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+            <div className="md:col-span-5">
+              <div className="relative">
+                <div className="bg-[#F4F4F5] rounded-2xl overflow-hidden">
+                  <img 
+                    src="https://customer-assets.emergentagent.com/job_lang-assist-2/artifacts/znpynlsl_N%C4%B0HAL%20RES%C4%B0M%20LOGO%20%C5%9EEFFAF.png"
+                    alt="Nihal Yayla - Founder of AUREM8"
+                    className="w-full h-auto object-cover"
+                    data-testid="founder-image"
+                  />
+                </div>
               </div>
-              
-              <h2 className="text-4xl md:text-5xl tracking-tight leading-tight font-medium text-white mb-6">
-                THE DIRECTOR
-              </h2>
-              
-              <p className="text-base leading-relaxed font-light text-[#A0AAB2] mb-4">
-                Hello, I am Nihal Yayla. Trained with the precision of a German 'Meister' (Master) and now the visionary Director of London-based AUREM8 LTD.
-              </p>
-              
-              <p className="text-base leading-relaxed font-light text-[#A0AAB2]">
-                After breaking free from corporate constraints to build my own digital empire, my mission is to provide you with more than just training—I offer the golden keys to seal your financial sovereignty. Let's seal your success story together.
-              </p>
             </div>
             
-            <div className="order-1 md:order-2">
-              <img 
-                src="https://customer-assets.emergentagent.com/job_lang-assist-2/artifacts/znpynlsl_N%C4%B0HAL%20RES%C4%B0M%20LOGO%20%C5%9EEFFAF.png"
-                alt="Nihal Yayla"
-                className="w-full h-auto object-cover rounded-lg border border-white/10"
-                data-testid="founder-image"
-              />
+            <div className="md:col-span-7">
+              <p className="text-xs sm:text-sm uppercase tracking-[0.2em] font-medium text-[#C19B76] font-['Outfit',sans-serif] mb-4">
+                The Director
+              </p>
+              
+              <h2 className="text-4xl sm:text-5xl font-light tracking-tight leading-tight text-[#0A0A0A] mb-8">
+                Meet Nihal Yayla
+              </h2>
+              
+              <p className="text-base sm:text-lg font-light leading-relaxed text-[#52525B] font-['Manrope',sans-serif] mb-4">
+                Trained with the precision of a German 'Meister' (Master) and now the visionary Director of London-based AUREM8 LTD.
+              </p>
+              
+              <p className="text-base sm:text-lg font-light leading-relaxed text-[#52525B] font-['Manrope',sans-serif]">
+                After breaking free from corporate constraints to build my own digital empire, my mission is to provide you with more than just training &mdash; I offer the golden keys to seal your financial sovereignty. Let's seal your success story together.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* The Signature Collection */}
-      <section className="py-24 md:py-32 bg-[#08080A]" data-testid="products-section">
+      {/* Products - Bento Grid */}
+      <section className="py-24 md:py-32 bg-[#FAFAFA]" data-testid="products-section">
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
           <div className="text-center mb-16">
-            <span className="text-xs tracking-[0.2em] uppercase font-medium text-[#D4AF37] mb-4 inline-block">
-              Premium Collection
-            </span>
-            <h2 className="text-4xl md:text-5xl tracking-tight leading-tight font-medium text-white">
-              THE SIGNATURE COLLECTION
+            <p className="text-xs sm:text-sm uppercase tracking-[0.2em] font-medium text-[#C19B76] font-['Outfit',sans-serif] mb-4">
+              Programs
+            </p>
+            <h2 className="text-4xl sm:text-5xl font-light tracking-tight leading-tight text-[#0A0A0A]">
+              The Signature Collection
             </h2>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
             {/* Free Starter Guide */}
             <div 
-              className="bg-[#ffffff]/[0.02] backdrop-blur-md border border-white/10 hover:border-[#D4AF37]/40 transition-all duration-500 shadow-2xl relative overflow-hidden p-8 md:p-12 group hover:-translate-y-1"
+              className="md:col-span-4 bg-white border border-black/5 rounded-2xl overflow-hidden p-8 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300"
               data-testid="product-free-guide"
             >
-              <div className="mb-6">
-                <Key className="w-12 h-12 text-[#D4AF37]" />
-              </div>
+              <Key className="w-10 h-10 text-[#C19B76] mb-6" strokeWidth={1.5} />
               
-              <h3 className="text-2xl md:text-3xl tracking-tight leading-snug font-normal text-white mb-4">
+              <h3 className="text-2xl sm:text-3xl font-medium tracking-tight text-[#0A0A0A] mb-3">
                 Free Starter Guide
               </h3>
               
-              <p className="text-base leading-relaxed font-light text-[#A0AAB2] mb-6">
-                Are you ready to stop trading your time for money and establish your own financial sovereignty? Discover how to enter the world of digital products with precision.
+              <p className="text-base font-light leading-relaxed text-[#52525B] font-['Manrope',sans-serif] mb-6">
+                Discover how to enter the world of digital products with the precision of a Meister. Your first step to financial sovereignty.
               </p>
+
+              <ul className="space-y-2 mb-8">
+                <li className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                  <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                  "Unlimited Freedom" E-book
+                </li>
+                <li className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                  <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                  3 Critical Digital Mistakes Guide
+                </li>
+                <li className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                  <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                  AUREM8 Community Access
+                </li>
+              </ul>
               
               <div className="mb-6">
-                <span className="text-4xl font-['Cormorant_Garamond',serif] text-[#D4AF37]">0€</span>
+                <span className="text-4xl font-['Playfair_Display',serif] text-[#0A0A0A]">0€</span>
               </div>
               
               <a 
                 href="https://aurem8.tentary.com/p/vXaT1E"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-transparent border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/10 transition-colors px-8 py-4 uppercase text-sm tracking-wide w-full text-center"
+                className="inline-flex w-full justify-center bg-white text-[#0A0A0A] border border-black/10 rounded-full px-8 py-3.5 font-medium font-['Outfit',sans-serif] hover:bg-black/5 transition-colors text-sm"
                 data-testid="cta-free-guide"
               >
-                Download Now
+                Download Free Guide
               </a>
             </div>
 
-            {/* OWA Academy */}
+            {/* OWA Wealth Academy - Featured */}
             <div 
-              className="bg-[#ffffff]/[0.02] backdrop-blur-md border-2 border-[#D4AF37]/60 hover:border-[#D4AF37] transition-all duration-500 shadow-2xl relative overflow-hidden p-8 md:p-12 group hover:-translate-y-1"
+              className="md:col-span-8 bg-white border border-black/5 rounded-2xl overflow-hidden hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 relative"
               data-testid="product-owa"
             >
-              <div className="absolute top-4 right-4">
-                <span className="bg-[#D4AF37] text-black text-xs px-3 py-1 uppercase tracking-wide">
+              <div className="absolute top-6 right-6 z-10">
+                <span className="bg-[#C19B76] text-white text-xs px-4 py-1.5 rounded-full font-['Outfit',sans-serif] font-medium uppercase tracking-wider">
                   Premium
                 </span>
               </div>
               
-              <div className="mb-6">
-                <Crown className="w-12 h-12 text-[#D4AF37]" />
+              <div className="grid grid-cols-1 md:grid-cols-2 h-full">
+                <div className="p-8 flex flex-col justify-center">
+                  <Crown className="w-10 h-10 text-[#C19B76] mb-6" strokeWidth={1.5} />
+                  
+                  <h3 className="text-2xl sm:text-3xl font-medium tracking-tight text-[#0A0A0A] mb-3">
+                    OWA Wealth Academy
+                  </h3>
+                  
+                  <p className="text-base font-light leading-relaxed text-[#52525B] font-['Manrope',sans-serif] mb-6">
+                    Master the power of digital assets, global marketing, and 24/7 automation. Build your own digital empire with Master Resell Rights.
+                  </p>
+
+                  <ul className="space-y-2 mb-8">
+                    <li className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                      <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                      Full Wealth Mastery Training
+                    </li>
+                    <li className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                      <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                      Master Resell Rights (100% Profit)
+                    </li>
+                    <li className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                      <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                      Step-by-Step Automation
+                    </li>
+                    <li className="flex items-center gap-2 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                      <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                      Global Branding Strategy
+                    </li>
+                  </ul>
+                  
+                  <div className="mb-6">
+                    <span className="text-4xl font-['Playfair_Display',serif] text-[#0A0A0A]">597€</span>
+                  </div>
+                  
+                  <a 
+                    href="https://aurem8.tentary.com/p/HcLtjE"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full justify-center bg-[#0A0A0A] text-white rounded-full px-8 py-3.5 font-medium font-['Outfit',sans-serif] hover:bg-[#27272A] transition-colors text-sm items-center gap-2"
+                    data-testid="cta-owa"
+                  >
+                    Start My Empire
+                    <ArrowRight className="w-4 h-4" strokeWidth={1.5} />
+                  </a>
+                </div>
+                
+                <div className="hidden md:block bg-[#F4F4F5]">
+                  <img 
+                    src="https://static.prod-images.emergentagent.com/jobs/9df2c18a-9907-4814-b04c-11dc1496a944/images/997ee5e3fd198650c452f36196f4543f336e581a34b60e16502ffb9f30ea8b87.png"
+                    alt="OWA Wealth Academy"
+                    className="w-full h-full object-cover"
+                    data-testid="owa-image"
+                  />
+                </div>
               </div>
-              
-              <h3 className="text-2xl md:text-3xl tracking-tight leading-snug font-normal text-white mb-4">
-                OWA Wealth Academy
-              </h3>
-              
-              <p className="text-base leading-relaxed font-light text-[#A0AAB2] mb-6">
-                Master the power of digital assets, global marketing, and 24/7 automation. Build your own digital empire with step-by-step guidance and Master Resell Rights.
-              </p>
-              
-              <div className="mb-6">
-                <span className="text-4xl font-['Cormorant_Garamond',serif] text-[#D4AF37]">597€</span>
-              </div>
-              
-              <a 
-                href="https://aurem8.tentary.com/p/HcLtjE"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block bg-[#D4AF37] text-black font-medium tracking-wide hover:bg-[#E8D399] transition-colors px-8 py-4 uppercase text-sm w-full text-center"
-                data-testid="cta-owa"
-              >
-                Start My Empire
-              </a>
             </div>
 
-            {/* UGC Mastery */}
+            {/* UGC Mastery - Full Width */}
             <div 
-              className="bg-[#ffffff]/[0.02] backdrop-blur-md border border-white/10 hover:border-[#D4AF37]/40 transition-all duration-500 shadow-2xl relative overflow-hidden p-8 md:p-12 group hover:-translate-y-1"
+              className="md:col-span-12 bg-white border border-black/5 rounded-2xl overflow-hidden hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300"
               data-testid="product-ugc"
             >
-              <div className="mb-6">
-                <TrendingUp className="w-12 h-12 text-[#D4AF37]" />
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 p-8">
+                <div className="md:col-span-2">
+                  <TrendingUp className="w-10 h-10 text-[#C19B76] mb-6" strokeWidth={1.5} />
+                  
+                  <h3 className="text-2xl sm:text-3xl font-medium tracking-tight text-[#0A0A0A] mb-3">
+                    UGC Mastery
+                  </h3>
+                  
+                  <p className="text-base font-light leading-relaxed text-[#52525B] font-['Manrope',sans-serif] mb-6 max-w-xl">
+                    Become a Content Strategist that brands cannot resist. Create your own digital equity and seal global brand collaborations. Starting rates of €150 – €500 per video, scaling to €2,000 – €7,000+ monthly.
+                  </p>
+                  
+                  <a 
+                    href="https://aurem8.tentary.com/p/ZiLqnQ"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex bg-white text-[#0A0A0A] border border-black/10 rounded-full px-8 py-3.5 font-medium font-['Outfit',sans-serif] hover:bg-black/5 transition-colors text-sm items-center gap-2"
+                    data-testid="cta-ugc"
+                  >
+                    Learn More
+                    <ArrowRight className="w-4 h-4" strokeWidth={1.5} />
+                  </a>
+                </div>
+                
+                <div className="flex flex-col justify-center gap-3">
+                  <div className="flex items-center gap-3">
+                    <Globe className="w-5 h-5 text-[#C19B76]" strokeWidth={1.5} />
+                    <span className="text-sm text-[#52525B] font-['Manrope',sans-serif]">Global Brand Collaborations</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <TrendingUp className="w-5 h-5 text-[#C19B76]" strokeWidth={1.5} />
+                    <span className="text-sm text-[#52525B] font-['Manrope',sans-serif]">Pro-level Hook Formulas</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <Shield className="w-5 h-5 text-[#C19B76]" strokeWidth={1.5} />
+                    <span className="text-sm text-[#52525B] font-['Manrope',sans-serif]">Earn in € and $</span>
+                  </div>
+                </div>
               </div>
-              
-              <h3 className="text-2xl md:text-3xl tracking-tight leading-snug font-normal text-white mb-4">
-                UGC Mastery
-              </h3>
-              
-              <p className="text-base leading-relaxed font-light text-[#A0AAB2] mb-6">
-                Become a Content Strategist that brands cannot resist. Create your own digital equity and seal global brand collaborations with high earnings potential.
-              </p>
-              
-              <div className="mb-6">
-                <span className="text-base text-[#A0AAB2]">Starting at €150 - €500 per video</span>
-              </div>
-              
-              <a 
-                href="https://aurem8.tentary.com/p/ZiLqnQ"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block bg-transparent border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/10 transition-colors px-8 py-4 uppercase text-sm tracking-wide w-full text-center"
-                data-testid="cta-ugc"
-              >
-                Learn More
-              </a>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Vision Section */}
-      <section 
-        className="relative py-32 md:py-40 overflow-hidden"
-        style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1683023635325-25312d10ccfb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBsb25kb24lMjBhcmNoaXRlY3R1cmUlMjBkYXJrfGVufDB8fHx8MTc3NjE3NjA0NXww&ixlib=rb-4.1.0&q=85')",
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundAttachment: 'fixed',
-        }}
-        data-testid="vision-section"
-      >
-        <div className="absolute inset-0 bg-black/80"></div>
-        
-        <div className="relative z-10 max-w-4xl mx-auto px-6 md:px-12 lg:px-24 text-center">
-          <h2 className="text-4xl md:text-5xl tracking-tight leading-tight font-medium text-white mb-6">
-            AUREM8 VISION
-          </h2>
-          
-          <blockquote className="text-2xl md:text-3xl font-['Cormorant_Garamond',serif] text-[#D4AF37] italic mb-8">
-            "YOUR DIGITAL FREEDOM, SEALED GLOBALLY."
-          </blockquote>
-          
-          <p className="text-base text-[#A0AAB2] font-light">
-            NIHAL YAYLA | Director of AUREM8 LTD | London, UK
-          </p>
         </div>
       </section>
 
       {/* Pricing Section */}
-      <section className="py-24 md:py-32 bg-[#030305]" data-testid="pricing-section">
+      <section className="py-24 md:py-32 bg-white" data-testid="pricing-section">
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
           <div className="text-center mb-16">
-            <span className="text-xs tracking-[0.2em] uppercase font-medium text-[#D4AF37] mb-4 inline-block">
-              Investment Options
-            </span>
-            <h2 className="text-4xl md:text-5xl tracking-tight leading-tight font-medium text-white">
-              CHOOSE YOUR SUCCESS PATH
+            <p className="text-xs sm:text-sm uppercase tracking-[0.2em] font-medium text-[#C19B76] font-['Outfit',sans-serif] mb-4">
+              Pricing
+            </p>
+            <h2 className="text-4xl sm:text-5xl font-light tracking-tight leading-tight text-[#0A0A0A]">
+              Choose Your Path
             </h2>
-            <p className="text-lg text-[#A0AAB2] mt-4">
+            <p className="text-base text-[#52525B] font-['Manrope',sans-serif] font-light mt-4">
               Invest in your digital sovereignty today
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            {/* Starter Blueprint */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            {/* Starter */}
             <div 
-              className="bg-[#ffffff]/[0.02] backdrop-blur-md border border-white/10 hover:border-[#D4AF37]/40 transition-all duration-500 shadow-2xl p-8 md:p-12"
+              className="bg-[#FAFAFA] border border-black/5 rounded-2xl p-8 md:p-10 hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300"
               data-testid="pricing-starter-card"
             >
-              <h3 className="text-2xl md:text-3xl tracking-tight leading-snug font-normal text-white mb-2">
-                THE STARTER BLUEPRINT
+              <h3 className="text-2xl font-medium tracking-tight text-[#0A0A0A] mb-2">
+                The Starter Blueprint
               </h3>
               
               <div className="mb-6">
-                <span className="text-5xl font-['Cormorant_Garamond',serif] text-[#D4AF37]">0€</span>
+                <span className="text-5xl font-['Playfair_Display',serif] text-[#0A0A0A]">0€</span>
               </div>
               
               <ul className="space-y-3 mb-8">
-                <li className="flex items-start gap-3">
-                  <Shield className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">"Unlimited Freedom" E-book</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Shield className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">3 Critical Digital Mistakes Guide</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Shield className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">Weekly Digital Wealth Insights</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Shield className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">AUREM8 Community Access</span>
-                </li>
+                {['"Unlimited Freedom" E-book', '3 Critical Digital Mistakes Guide', 'Weekly Digital Wealth Insights', 'AUREM8 Community Access'].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                    <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                    {item}
+                  </li>
+                ))}
               </ul>
               
               <a 
                 href="https://aurem8.tentary.com/p/vXaT1E"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-transparent border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/10 transition-colors px-8 py-4 uppercase text-sm tracking-wide w-full text-center"
+                className="inline-flex w-full justify-center bg-white text-[#0A0A0A] border border-black/10 rounded-full px-8 py-3.5 font-medium font-['Outfit',sans-serif] hover:bg-black/5 transition-colors text-sm"
                 data-testid="pricing-starter-cta"
               >
                 Get My Blueprint
               </a>
             </div>
 
-            {/* OWA Wealth Academy */}
+            {/* OWA */}
             <div 
-              className="bg-[#ffffff]/[0.02] backdrop-blur-md border-2 border-[#D4AF37]/60 hover:border-[#D4AF37] transition-all duration-500 shadow-2xl p-8 md:p-12 relative"
+              className="bg-white border-2 border-[#C19B76]/30 rounded-2xl p-8 md:p-10 relative hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(0,0,0,0.06)] transition-all duration-300"
               data-testid="pricing-owa-card"
             >
-              <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                <span className="bg-[#D4AF37] text-black text-xs px-4 py-2 uppercase tracking-wide">
+              <div className="absolute -top-3 left-1/2 -translate-x-1/2">
+                <span className="bg-[#C19B76] text-white text-xs px-4 py-1.5 rounded-full font-['Outfit',sans-serif] font-medium tracking-wide">
                   Most Popular
                 </span>
               </div>
               
-              <h3 className="text-2xl md:text-3xl tracking-tight leading-snug font-normal text-white mb-2">
-                OWA WEALTH ACADEMY
+              <h3 className="text-2xl font-medium tracking-tight text-[#0A0A0A] mb-2">
+                OWA Wealth Academy
               </h3>
               
               <div className="mb-6">
-                <span className="text-5xl font-['Cormorant_Garamond',serif] text-[#D4AF37]">597€</span>
+                <span className="text-5xl font-['Playfair_Display',serif] text-[#0A0A0A]">597€</span>
               </div>
               
               <ul className="space-y-3 mb-8">
-                <li className="flex items-start gap-3">
-                  <Crown className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">Full Wealth Mastery Training</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Crown className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">Master Resell Rights (100% Profit)</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Crown className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">Step-by-Step Automation Setup</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Crown className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">Global Branding Strategy</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Crown className="w-5 h-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
-                  <span className="text-[#A0AAB2]">Direct Professional Support</span>
-                </li>
+                {['Full Wealth Mastery Training', 'Master Resell Rights (100% Profit)', 'Step-by-Step Automation Setup', 'Global Branding Strategy', 'Direct Professional Support'].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-sm text-[#52525B] font-['Manrope',sans-serif]">
+                    <Check className="w-4 h-4 text-[#C19B76]" strokeWidth={1.5} />
+                    {item}
+                  </li>
+                ))}
               </ul>
               
               <a 
                 href="https://aurem8.tentary.com/p/HcLtjE"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-[#D4AF37] text-black font-medium tracking-wide hover:bg-[#E8D399] transition-colors px-8 py-4 uppercase text-sm w-full text-center"
+                className="inline-flex w-full justify-center bg-[#0A0A0A] text-white rounded-full px-8 py-3.5 font-medium font-['Outfit',sans-serif] hover:bg-[#27272A] transition-colors text-sm items-center gap-2"
                 data-testid="pricing-owa-cta"
               >
                 Start My Empire Now
+                <ArrowRight className="w-4 h-4" strokeWidth={1.5} />
               </a>
             </div>
           </div>

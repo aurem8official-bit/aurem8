@@ -1,23 +1,47 @@
+import { Link } from 'react-router-dom';
+
 const Footer = () => {
   return (
-    <footer 
-      className="bg-[#08080A] border-t border-white/5 py-12"
-      data-testid="footer"
-    >
+    <footer className="bg-[#FAFAFA] border-t border-black/5 py-16" data-testid="footer">
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
-        <div className="text-center">
-          <p className="text-[#60606B] text-sm">
-            © {new Date().getFullYear()} AUREM8 LTD. All rights reserved.
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+          <div className="md:col-span-2">
+            <span className="text-3xl font-['Playfair_Display',serif] font-medium text-[#0A0A0A] tracking-tight">
+              AUREM8
+            </span>
+            <p className="text-sm font-['Manrope',sans-serif] font-light text-[#52525B] mt-4 max-w-sm leading-relaxed">
+              Build your global wealth and seal your financial sovereignty with AUREM8 LTD.
+            </p>
+          </div>
+          
+          <div>
+            <h4 className="text-xs font-['Outfit',sans-serif] uppercase tracking-[0.2em] font-medium text-[#C19B76] mb-4">
+              Navigation
+            </h4>
+            <div className="flex flex-col gap-3">
+              <Link to="/" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-home">Home</Link>
+              <a href="https://aurem8.tentary.com/" target="_blank" rel="noopener noreferrer" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-shop">The Shop</a>
+              <Link to="/about" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-about">About</Link>
+              <Link to="/contact" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-contact">Contact</Link>
+            </div>
+          </div>
+          
+          <div>
+            <h4 className="text-xs font-['Outfit',sans-serif] uppercase tracking-[0.2em] font-medium text-[#C19B76] mb-4">
+              Connect
+            </h4>
+            <div className="flex flex-col gap-3">
+              <a href="https://www.instagram.com/aurem_8/" target="_blank" rel="noopener noreferrer" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-instagram">Instagram</a>
+              <a href="mailto:info@aurem8.com" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-email">info@aurem8.com</a>
+              <Link to="/privacy-policy" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-privacy">Privacy Policy</Link>
+            </div>
+          </div>
+        </div>
+        
+        <div className="border-t border-black/5 pt-8">
+          <p className="text-xs font-['Manrope',sans-serif] text-[#A1A1AA]">
+            &copy; {new Date().getFullYear()} AUREM8 LTD. All rights reserved.
           </p>
-          <a 
-            href="https://aurem8.com/privacy-policy/" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="text-[#D4AF37] hover:text-[#E8D399] text-sm mt-2 inline-block transition-colors"
-            data-testid="privacy-policy-link"
-          >
-            Privacy Policy
-          </a>
         </div>
       </div>
     </footer>
