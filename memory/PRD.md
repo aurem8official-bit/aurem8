@@ -1,62 +1,53 @@
 # AUREM8 Website - PRD
 
 ## Original Problem Statement
-Kullanıcı mevcut www.aurem8.com web sitesini beğenmedi (uyumsuz renkler, kötü görsel orantılar, profesyonel olmayan görünüm). Yeniden tasarlanmasını istedi. Önce koyu lüks tema denendi, sonra kullanıcı minimalist (açık/beyaz) temaya geçmek istedi.
+Kullanici mevcut www.aurem8.com web sitesini begenmedi (uyumsuz renkler, kotu gorsel orantilar, profesyonel olmayan gorunum). Yeniden tasarlanmasini istedi. Minimalist, sik, lux ama guven veren bir tasarim istendi. 3 dil destegi, blog, newsletter ve iletisim formu eklendi.
 
 ## Architecture
-- **Frontend:** React 19 + Tailwind CSS + React Router
-- **Backend:** FastAPI (Python) + MongoDB (basit status API - henüz kullanılmıyor)
-- **Pages:** Home, About, Contact, Privacy Policy
-- **Design:** Minimalist, açık tema, Playfair Display + Manrope + Outfit fonts
-- **External Links:** Tüm ürün linkleri aurem8.tentary.com'a yönlendiriliyor
-
-## User Personas
-- **Nihal Yayla (Founder):** AUREM8 LTD direktörü, Londra merkezli
-- **Target Audience:** Dijital ürünler ile gelir elde etmek isteyen girişimciler
-
-## Core Requirements
-- ✅ Profesyonel, minimalist tasarım
-- ✅ Uyumlu renk paleti
-- ✅ Dengeli görsel orantılar
-- ✅ Tüm dış linklerin korunması (Shop, Ürünler, Instagram, Email, Office)
-- ✅ Founder'ın kendi fotoğrafının kullanılması
-- ✅ Privacy Policy sayfası
-- ✅ Mobil responsive tasarım
-- ✅ Mobil menü
+- **Frontend:** React 19 + Tailwind CSS + React Router + Context API (dil)
+- **Backend:** FastAPI (Python) + MongoDB (newsletter, contact, blog)
+- **Pages:** Home, About, Contact, Blog, Blog Post Detail, Privacy Policy
+- **Design:** Minimalist acik tema, Playfair Display + Manrope + Outfit fonts, altin aksanlar (#C19B76)
+- **Languages:** EN, TR, DE (dinamik dil degistirici)
+- **External Links:** Tum urun linkleri aurem8.tentary.com'a yonlendiriliyor
 
 ## What's Been Implemented (Jan 2026)
-- [x] 4 sayfalı minimalist web sitesi (Home, About, Contact, Privacy Policy)
-- [x] Glassmorphism header, responsive footer
+- [x] 6 sayfali cok dilli web sitesi (Home, About, Contact, Blog, Blog Post, Privacy Policy)
+- [x] 3 dil destegi: Ingilizce, Turkce, Almanca (tum icerik)
+- [x] Dil degistirici (header'da EN/TR/DE butonlari)
+- [x] Newsletter email toplama sistemi (MongoDB'ye kayit)
+- [x] Iletisim formu (ad, email, mesaj - MongoDB'ye kayit)
+- [x] Blog bolumu (3 baslangic yazisi, 3 dilde)
+- [x] Trust strip (London Based, Global Reach, 100% Profit MRR, 24/7 Automation)
 - [x] Hero section with CTA buttons
 - [x] Director/Founder section with personal photo
 - [x] Product showcase (Bento Grid: Free Guide, OWA, UGC)
 - [x] Pricing comparison (Starter vs OWA)
-- [x] Vision/Mission strip
-- [x] Contact cards (Office, Instagram, Email)
+- [x] Vision/Mission section
+- [x] Contact cards (Office/Google Maps, Instagram, Email mailto)
 - [x] Company info section
 - [x] Privacy Policy page
-- [x] Mobile hamburger menu
+- [x] Mobile hamburger menu with language switcher
 - [x] All external links preserved
-- [x] All tests passed (100%)
+- [x] All tests passed (Backend 100%, Frontend 100%)
+
+## API Endpoints
+- POST /api/newsletter - Email kayit
+- GET /api/newsletter/count - Abone sayisi
+- POST /api/contact - Iletisim formu gonderimi
+- GET /api/blog - Blog yazilari listesi
+- GET /api/blog/:slug - Blog yazisi detayi
 
 ## Prioritized Backlog
-### P0 - Done
-- All core pages implemented and tested
-
 ### P1 - Next
 - SEO meta tags optimization
-- Open Graph/Twitter card meta tags
 - Favicon/brand icon
-- Loading animation/skeleton
+- Email otomasyon entegrasyonu (SendGrid)
+- Daha fazla blog yazisi
+- Testimonial/sosyal kanit bolumu (musteri kazanildikca)
 
 ### P2 - Future
-- Blog/content section
-- Testimonials/social proof carousel
-- Multi-language support (TR/EN/DE)
-- Analytics integration
-- Newsletter signup form
-
-## Next Tasks
-1. Domain bağlama (www.aurem8.com) - Deployment gerekli
-2. SEO optimizasyonu
-3. Kullanıcı geri bildirimlerine göre ince ayarlar
+- Admin paneli (newsletter listesi, iletisim mesajlari)
+- Analytics entegrasyonu
+- A/B test icin farkli landing page varyantlari
+- Video icerik entegrasyonu (kullanici hazir oldugunda)
