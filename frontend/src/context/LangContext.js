@@ -49,54 +49,54 @@ const translations = {
     footer: { rights: "All rights reserved.", company: "AUREM8 LTD | London, UK" }
   },
   tr: {
-    nav: { home: "Ana Sayfa", about: "Hakkimda", owa: "OWA Akademi", contact: "Iletisim", cta: "Hemen Basla" },
+    nav: { home: "Ana Sayfa", about: "Hakk\u0131mda", owa: "OWA Akademi", contact: "\u0130leti\u015fim", cta: "Hemen Ba\u015fla" },
     hero: {
-      title1: "Sifirdan Dijital",
-      title2: "Imparatorluga",
-      desc: "Bu ise mukemmel bir planla baslamadim. Sorularla, zorluklarla ve daha iyi bir hayat kurma istegiyle basladim. Bugum dijital sistemler ve AI sayesinde online gelir olusturuyorum. Eger buradaysan, muhtemelen sen de daha fazlasini istiyorsun.",
-      cta: "Sistemi Kesfet"
+      title1: "S\u0131f\u0131rdan Dijital",
+      title2: "\u0130mparatorlu\u011fa",
+      desc: "Bu i\u015fe m\u00fckemmel bir planla ba\u015flamad\u0131m. Sorularla, zorluklarla ve daha iyi bir hayat kurma iste\u011fiyle ba\u015flad\u0131m. Bug\u00fcn dijital sistemler ve AI sayesinde online gelir olu\u015fturuyorum. E\u011fer buradaysan, muhtemelen sen de daha fazlas\u0131n\u0131 istiyorsun.",
+      cta: "Sistemi Ke\u015ffet"
     },
     story: {
       overline: "Benim Hikayem",
       title: "Nihal Yayla",
-      p1: "Merhaba, ben Nihal. Bu ise mukemmel bir planla baslamadim. Sorularla, zorluklarla ve daha iyi bir hayat kurma istegiyle basladim.",
-      p2: "Bugun dijital sistemler ve AI sayesinde online gelir olusturuyorum. Bircok kisi bu sistemle ek gelir olusturarak baslar. Bazilari aylik 1.000 - 3.000 Euro seviyelerine ulasir.",
-      p3: "Dogru sistem ve istikrarla bu zamanla buyuyebilir. Mukemmel olmak zorunda degilsin. Sadece baslaman yeterli.",
-      p4: "Senin yolculugun burada basliyor. Sana sadece bir sey satmak icin burada degilim. Sana bu surece nasil baslayacagini adim adim gostermek icin buradayim."
+      p1: "Merhaba, ben Nihal. Bu i\u015fe m\u00fckemmel bir planla ba\u015flamad\u0131m. Sorularla, zorluklarla ve daha iyi bir hayat kurma iste\u011fiyle ba\u015flad\u0131m.",
+      p2: "Bug\u00fcn dijital sistemler ve AI sayesinde online gelir olu\u015fturuyorum. Bir\u00e7ok ki\u015fi bu sistemle ek gelir olu\u015fturarak ba\u015flar. Baz\u0131lar\u0131 ayl\u0131k 1.000 - 3.000 Euro seviyelerine ula\u015f\u0131r.",
+      p3: "Do\u011fru sistem ve istikrarla bu zamanla b\u00fcy\u00fcyebilir. M\u00fckemmel olmak zorunda de\u011filsin. Sadece ba\u015flaman yeterli.",
+      p4: "Senin yolculu\u011fun burada ba\u015fl\u0131yor. Sana sadece bir \u015fey satmak i\u00e7in burada de\u011filim. Sana bu s\u00fcrece nas\u0131l ba\u015flayaca\u011f\u0131n\u0131 ad\u0131m ad\u0131m g\u00f6stermek i\u00e7in burada y\u0131m."
     },
     owa_intro: {
-      overline: "Dijital Servetin Anahtari",
+      overline: "Dijital Servetin Anahtar\u0131",
       title: "OWA Nedir?",
-      desc: "OWA Academy bir egitimden ote, adiniza calisan sinirlari olmayan bir dijital varliktir. Master Resell Rights (MRR) sayesinde egitimi bir kez edinince, ona sahip olmakla kalmaz, kendi markaniz altinda yuzde yuz karla binlerce kez satma yetkisine sahip olursunuz.",
-      features: ["Hazir is modeli — sifirdan urun uretme zahmeti yok", "Dil engelini asan guc — Turkce, Almanca, Ingilizce ve Hollandaca", "Gizli maliyet yok — bir kez alin, omur boyu erisim ve topluluk destegi", "Deneyime ihtiyaciniz yok — sadece bir akilli telefon ve internet yeter"]
+      desc: "OWA Academy bir e\u011fitimden \u00f6te, ad\u0131n\u0131za \u00e7al\u0131\u015fan s\u0131n\u0131rlar\u0131 olmayan bir dijital varl\u0131kt\u0131r. Master Resell Rights (MRR) sayesinde e\u011fitimi bir kez edinince, ona sahip olmakla kalmaz, kendi markan\u0131z alt\u0131nda y\u00fczde y\u00fcz k\u00e2rla binlerce kez satma yetkisine sahip olursunuz.",
+      features: ["Haz\u0131r i\u015f modeli \u2014 s\u0131f\u0131rdan \u00fcr\u00fcn \u00fcretme zahmeti yok", "Dil engelini a\u015fan g\u00fc\u00e7 \u2014 T\u00fcrk\u00e7e, Almanca, \u0130ngilizce ve Hollandaca", "Gizli maliyet yok \u2014 bir kez al\u0131n, \u00f6m\u00fcr boyu eri\u015fim ve topluluk deste\u011fi", "Deneyime ihtiyac\u0131n\u0131z yok \u2014 sadece bir ak\u0131ll\u0131 telefon ve internet yeter"]
     },
     digital: {
-      overline: "Dijital Urunler",
-      title: "Dijital Urunler Nedir?",
-      desc: "Kargo, stok, depo gerektirmeyen urunler. Bilgi ve tecrubenizin e-kitap, video, sablon olarak paketlenmis hali. Bir kez uretilir, binlerce kez satilir. Kar marji yuzde yuz, sinir yok.",
-      items: ["E-Kitaplar ve Rehberler", "Video Kurslar ve Masterclass", "Sablonlar ve Kontrol Listeleri", "Otomasyon Sistemleri"]
+      overline: "Dijital \u00dcr\u00fcnler",
+      title: "Dijital \u00dcr\u00fcnler Nedir?",
+      desc: "Kargo, stok, depo gerektirmeyen \u00fcr\u00fcnler. Bilgi ve tecr\u00fcbenizin e-kitap, video, \u015fablon olarak paketlenmi\u015f hali. Bir kez \u00fcretilir, binlerce kez sat\u0131l\u0131r. K\u00e2r marj\u0131 y\u00fczde y\u00fcz, s\u0131n\u0131r yok.",
+      items: ["E-Kitaplar ve Rehberler", "Video Kurslar ve Masterclass", "\u015eablonlar ve Kontrol Listeleri", "Otomasyon Sistemleri"]
     },
     mrr: {
       overline: "MRR",
       title: "Master Resell Rights",
-      desc: "Urunu hem kullanma hem de yuzde yuz karla baskasina satma hakki. Bir kez satin alin, sonsuz kez satin. Musterileriniz de satabilir — kazan-kazan ekosistemi."
+      desc: "\u00dcr\u00fcn\u00fc hem kullanma hem de y\u00fczde y\u00fcz k\u00e2rla ba\u015fkas\u0131na satma hakk\u0131. Bir kez sat\u0131n al\u0131n, sonsuz kez sat\u0131n. M\u00fc\u015fterileriniz de satabilir \u2014 kazan-kazan ekosistemi."
     },
     cta_section: {
-      title: "Imparatorlugunuz Sizi Bekliyor",
-      desc: "Yuzunuzu gostermenize, devasa sermayeler harcamaniza veya deneyiminiz olmasina gerek yok. Sadece dogru sistem ve strateji. Baslamak icin en dogru zaman simdi.",
-      btn: "Sistemi Incele"
+      title: "\u0130mparatorlu\u011funuz Sizi Bekliyor",
+      desc: "Y\u00fcz\u00fcn\u00fcz\u00fc g\u00f6stermenize, devasa sermayeler harcaman\u0131za veya deneyiminiz olmas\u0131na gerek yok. Sadece do\u011fru sistem ve strateji. Ba\u015flamak i\u00e7in en do\u011fru zaman \u015fimdi.",
+      btn: "Sistemi \u0130ncele"
     },
     contact: {
-      overline: "Iletisim",
-      title: "Baglanti Kuralim",
-      desc: "Yolculugunuza baslamaya hazir misiniz? Bize ulasin.",
+      overline: "\u0130leti\u015fim",
+      title: "Ba\u011flant\u0131 Kural\u0131m",
+      desc: "Yolculu\u011funuza ba\u015flamaya haz\u0131r m\u0131s\u0131n\u0131z? Bize ula\u015f\u0131n.",
       office: "Londra Ofisi",
       address: "71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom"
     },
-    footer: { rights: "Tum haklari saklidir.", company: "AUREM8 LTD | Londra, Ingiltere" }
+    footer: { rights: "T\u00fcm haklar\u0131 sakl\u0131d\u0131r.", company: "AUREM8 LTD | Londra, \u0130ngiltere" }
   },
   de: {
-    nav: { home: "Startseite", about: "Uber Mich", owa: "OWA Akademie", contact: "Kontakt", cta: "Jetzt Starten" },
+    nav: { home: "Startseite", about: "\u00dcber Mich", owa: "OWA Akademie", contact: "Kontakt", cta: "Jetzt Starten" },
     hero: {
       title1: "Von Null zum",
       title2: "Digitalen Imperium",
@@ -107,15 +107,15 @@ const translations = {
       overline: "Meine Geschichte",
       title: "Nihal Yayla",
       p1: "Hallo, ich bin Nihal. Ich habe nicht mit einem perfekten Plan angefangen. Ich begann mit Fragen, Herausforderungen und dem Wunsch nach einem besseren Leben.",
-      p2: "Heute generiere ich Online-Einkommen durch digitale Systeme und KI. Viele Menschen beginnen damit, mit diesem System ein zusaetzliches Einkommen aufzubauen. Manche erreichen 1.000 bis 3.000 Euro im Monat.",
-      p3: "Mit dem richtigen System und Bestaendigkeit kann dies mit der Zeit wachsen. Du musst nicht perfekt sein. Du musst nur anfangen.",
-      p4: "Deine Reise beginnt hier. Ich bin nicht hier, um dir etwas zu verkaufen. Ich bin hier, um dir Schritt fuer Schritt zu zeigen, wie du diesen Prozess starten kannst."
+      p2: "Heute generiere ich Online-Einkommen durch digitale Systeme und KI. Viele Menschen beginnen damit, mit diesem System ein zus\u00e4tzliches Einkommen aufzubauen. Manche erreichen 1.000 bis 3.000 Euro im Monat.",
+      p3: "Mit dem richtigen System und Best\u00e4ndigkeit kann dies mit der Zeit wachsen. Du musst nicht perfekt sein. Du musst nur anfangen.",
+      p4: "Deine Reise beginnt hier. Ich bin nicht hier, um dir etwas zu verkaufen. Ich bin hier, um dir Schritt f\u00fcr Schritt zu zeigen, wie du diesen Prozess starten kannst."
     },
     owa_intro: {
-      overline: "Der Schluessel zum Digitalen Wohlstand",
+      overline: "Der Schl\u00fcssel zum Digitalen Wohlstand",
       title: "Was ist OWA?",
-      desc: "OWA Academy ist mehr als Bildung — es ist ein grenzenloser digitaler Vermoegenswert. Mit Master Resell Rights (MRR) koennen Sie das Training einmal erwerben und dann tausendmal unter Ihrer eigenen Marke mit 100 Prozent Gewinn verkaufen.",
-      features: ["Fertiges Geschaeftsmodell — keine eigene Produktentwicklung noetig", "Ueberwindet Sprachbarrieren — Tuerkisch, Deutsch, Englisch und Niederlaendisch", "Keine versteckten Kosten — einmal kaufen, lebenslanger Zugang", "Keine Erfahrung noetig — nur ein Smartphone und Internet"]
+      desc: "OWA Academy ist mehr als Bildung \u2014 es ist ein grenzenloser digitaler Verm\u00f6genswert. Mit Master Resell Rights (MRR) k\u00f6nnen Sie das Training einmal erwerben und dann tausendmal unter Ihrer eigenen Marke mit 100 Prozent Gewinn verkaufen.",
+      features: ["Fertiges Gesch\u00e4ftsmodell \u2014 keine eigene Produktentwicklung n\u00f6tig", "\u00dcberwindet Sprachbarrieren \u2014 T\u00fcrkisch, Deutsch, Englisch und Niederl\u00e4ndisch", "Keine versteckten Kosten \u2014 einmal kaufen, lebenslanger Zugang", "Keine Erfahrung n\u00f6tig \u2014 nur ein Smartphone und Internet"]
     },
     digital: {
       overline: "Digitale Produkte",
@@ -126,18 +126,18 @@ const translations = {
     mrr: {
       overline: "MRR",
       title: "Master Resell Rights",
-      desc: "Das Recht, das Produkt sowohl zu nutzen als auch mit 100 Prozent Gewinn weiterzuverkaufen. Einmal kaufen, unbegrenzt weiterverkaufen. Ihre Kunden koennen es auch weiterverkaufen."
+      desc: "Das Recht, das Produkt sowohl zu nutzen als auch mit 100 Prozent Gewinn weiterzuverkaufen. Einmal kaufen, unbegrenzt weiterverkaufen. Ihre Kunden k\u00f6nnen es auch weiterverkaufen."
     },
     cta_section: {
       title: "Ihr Imperium Wartet",
-      desc: "Kein Gesicht zeigen, kein grosses Kapital, keine Erfahrung noetig. Nur das richtige System und die richtige Strategie. Die Zeit zu starten ist jetzt.",
+      desc: "Kein Gesicht zeigen, kein gro\u00dfes Kapital, keine Erfahrung n\u00f6tig. Nur das richtige System und die richtige Strategie. Die Zeit zu starten ist jetzt.",
       btn: "System Entdecken"
     },
     contact: {
       overline: "Kontakt",
       title: "Verbinden Wir Uns",
       desc: "Bereit, Ihre Reise zu beginnen? Kontaktieren Sie uns.",
-      office: "London Buero",
+      office: "London B\u00fcro",
       address: "71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom"
     },
     footer: { rights: "Alle Rechte vorbehalten.", company: "AUREM8 LTD | London, UK" }
