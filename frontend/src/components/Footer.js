@@ -24,7 +24,8 @@ const Footer = () => {
           <div>
             <h4 className="text-xs font-['Outfit',sans-serif] uppercase tracking-[0.2em] font-medium text-[#C19B76] mb-4">{t.footer.connect}</h4>
             <div className="flex flex-col gap-3">
-              <a href="https://www.instagram.com/aurem_8/" target="_blank" rel="noopener noreferrer" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-instagram">Instagram</a>
+              <a href="https://www.instagram.com/aurem8.digital/" target="_blank" rel="noopener noreferrer" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-instagram">Instagram</a>
+              <a href="https://tr.pinterest.com/aurem8official/" target="_blank" rel="noopener noreferrer" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-pinterest">Pinterest</a>
               <a href="mailto:info@aurem8.com" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-email">info@aurem8.com</a>
               <Link to="/privacy-policy" className="text-sm font-['Manrope',sans-serif] text-[#52525B] hover:text-[#0A0A0A] transition-colors" data-testid="footer-privacy">{t.footer.privacy}</Link>
             </div>

@@ -1,35 +1,26 @@
 # AUREM8 Website - PRD
 
-## Original Problem Statement
-Kullanici mevcut www.aurem8.com web sitesini begenmedi. Minimalist, sik, lux ama guven veren bir tasarim istendi. 3 dil destegi, blog, newsletter, iletisim formu, OWA detay sayfasi eklendi.
+## Proje
+AUREM8 LTD - Dijital egitim ve urun platformu web sitesi
 
-## Architecture
-- **Frontend:** React 19 + Tailwind CSS + React Router + Context API (dil)
-- **Backend:** FastAPI (Python) + MongoDB (newsletter, contact, blog)
-- **Pages:** Home, About, Contact, Blog, Blog Post, OWA Detail, Privacy Policy
-- **Design:** Minimalist acik tema, Playfair Display + Manrope + Outfit fonts
-- **Languages:** EN, TR, DE
+## Guncel Durum (Mayis 2026)
+- 7 sayfali cok dilli web sitesi (Home, About, Contact, Blog, Blog Post, OWA, Privacy Policy)
+- 3 dil: EN, TR, DE
+- Minimalist acik tema, Playfair Display + Manrope + Outfit
+- Newsletter + Contact form (MongoDB backend)
+- Deploy: GitHub (aurem8official-bit/aurem8) + Vercel (aurem8.vercel.app)
+- Domain: www.aurem8.com (DNS yayilim bekliyor)
 
-## What's Been Implemented (Jan 2026)
-- [x] 7 sayfali cok dilli web sitesi
-- [x] 3 dil destegi: EN, TR, DE
-- [x] Hero with warm woman-at-laptop image
-- [x] Newsletter email toplama (MongoDB)
-- [x] Iletisim formu (MongoDB)
-- [x] Blog (3 yazi, 3 dilde)
-- [x] OWA detay sayfasi (30+ modul, 6 kategori, avantajlar, CTA)
-- [x] Trust strip, Vision, Director, Products, Pricing
-- [x] Mobile responsive + hamburger menu
-- [x] All external links preserved
-- [x] All tests passed
+## Son Guncelleme
+- Yeni founder fotografi eklendi
+- Instagram: aurem8.digital olarak guncellendi
+- Pinterest (@aurem8official) eklendi
+- PDF icerigine gore hikaye guncellendi
+- Tentary shop linki korundu
 
-## Prioritized Backlog
-### P1
-- SEO meta tags, Favicon
-- SendGrid email otomasyon
-- Testimonial bolumu (musteri kazanildikca)
-
-### P2
-- Admin paneli
-- Video icerik entegrasyonu
-- A/B test landing page varyantlari
+## Linkler
+- Shop: https://aurem8.tentary.com/
+- Instagram: https://www.instagram.com/aurem8.digital/
+- Pinterest: https://tr.pinterest.com/aurem8official/
+- Email: info@aurem8.com
+- Adres: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ

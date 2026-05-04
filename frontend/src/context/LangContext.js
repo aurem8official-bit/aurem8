@@ -15,8 +15,8 @@ const translations = {
     director: {
       overline: "The Director",
       title: "Meet Nihal Yayla",
-      p1: "Trained with the precision of a German 'Meister' (Master) and now the visionary Director of London-based AUREM8 LTD.",
-      p2: "After breaking free from corporate constraints to build my own digital empire, my mission is to provide you with more than just training — I offer the golden keys to seal your financial sovereignty. Let's seal your success story together."
+      p1: "Born in Germany, I became a certified Meister (Master). After moving to Turkey, I worked as a corporate training specialist, then opened my own salon. When the pandemic hit and I lost my husband, I found myself alone with two children — searching for a way out.",
+      p2: "That's when I discovered the digital world. I turned my pain into power, built AUREM8 LTD from London, and now I help others build their own digital empires. You don't need to show your face, spend huge capital, or have experience — just the right system and strategy."
     },
     products: {
       overline: "Programs",
@@ -54,7 +54,7 @@ const translations = {
       office: "Office",
       office_desc: "Visit our London headquarters",
       follow: "Follow The Vision",
-      follow_desc: "@aurem_8 on Instagram",
+      follow_desc: "@aurem8.digital on Instagram",
       email: "Email Us",
       email_desc: "info@aurem8.com",
       form_title: "Send Us a Message",
@@ -81,8 +81,8 @@ const translations = {
     director: {
       overline: "Direktor",
       title: "Nihal Yayla",
-      p1: "Alman 'Meister' (Usta) hassasiyetiyle yetismis ve simdi Londra merkezli AUREM8 LTD'nin vizyoner Direktoru.",
-      p2: "Kurumsal kisitlamalardan kurtulup kendi dijital imparatorlugumu kurmak icin yola ciktim. Misyonum size sadece egitim degil, finansal egemenliginizi muhurleyecek altin anahtarlari sunmak. Basari hikayenizi birlikte muhurleyelim."
+      p1: "Almanya'da dogdum, sertifikali bir Meister (Usta) oldum. Turkiye'ye tasinip kurumsal sirkette egitim uzmani olarak calistim, sonra kendi salonumu actim. Pandemi vurdu ve esimi kaybettigimde, iki cocugumla tek basima kaldim — bir cikis yolu ariyordum.",
+      p2: "Iste o zaman dijital dunyayi kesfettim. Acimi guce donusturdum, Londra'dan AUREM8 LTD'yi kurdum ve simdi baskalarina kendi dijital imparatorluklarini kurmalarinda yardimci oluyorum. Yuzunu gostermene, devasa sermayeler harcamana veya deneyimin olmasina gerek yok — sadece dogru sistem ve strateji yeterli."
     },
     products: {
       overline: "Programlar",
@@ -120,7 +120,7 @@ const translations = {
       office: "Ofis",
       office_desc: "Londra merkezimizi ziyaret edin",
       follow: "Vizyonu Takip Et",
-      follow_desc: "Instagram'da @aurem_8",
+      follow_desc: "Instagram'da @aurem8.digital",
       email: "Email Gonder",
       email_desc: "info@aurem8.com",
       form_title: "Bize Mesaj Gonderin",
@@ -147,8 +147,8 @@ const translations = {
     director: {
       overline: "Die Direktorin",
       title: "Nihal Yayla",
-      p1: "Ausgebildet mit der Prazision einer deutschen Meisterin und jetzt visionare Direktorin der in London ansassigen AUREM8 LTD.",
-      p2: "Nachdem ich mich von unternehmerischen Zwangen befreit habe, um mein eigenes digitales Imperium aufzubauen, ist es meine Mission, Ihnen die goldenen Schlussel zu Ihrer finanziellen Souveranitat zu bieten."
+      p1: "In Deutschland geboren, wurde ich zertifizierte Meisterin. Nach meinem Umzug in die Turkei arbeitete ich als Trainerin, eroffnete meinen eigenen Salon. Als die Pandemie kam und ich meinen Mann verlor, stand ich allein mit zwei Kindern da.",
+      p2: "Dann entdeckte ich die digitale Welt. Ich verwandelte meinen Schmerz in Starke, grundete AUREM8 LTD in London und helfe nun anderen, ihr digitales Imperium aufzubauen. Kein Gesicht zeigen, kein grosses Kapital, keine Erfahrung notig — nur das richtige System."
     },
     products: {
       overline: "Programme",
@@ -186,7 +186,7 @@ const translations = {
       office: "Buro",
       office_desc: "Besuchen Sie unser Londoner Hauptquartier",
       follow: "Folgen Sie der Vision",
-      follow_desc: "@aurem_8 auf Instagram",
+      follow_desc: "@aurem8.digital auf Instagram",
       email: "E-Mail",
       email_desc: "info@aurem8.com",
       form_title: "Nachricht Senden",

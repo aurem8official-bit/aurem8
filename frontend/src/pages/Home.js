@@ -53,7 +53,7 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
             <div className="md:col-span-5">
               <div className="bg-[#F4F4F5] rounded-2xl overflow-hidden">
-                <img src="https://customer-assets.emergentagent.com/job_lang-assist-2/artifacts/znpynlsl_N%C4%B0HAL%20RES%C4%B0M%20LOGO%20%C5%9EEFFAF.png" alt="Nihal Yayla" className="w-full h-auto object-cover" data-testid="founder-image" />
+                <img src="https://customer-assets.emergentagent.com/job_lang-assist-2/artifacts/jdfld03k_ChatGPT%20Image%2024%20Nis%202026%2015_53_14.png" alt="Nihal Yayla" className="w-full h-auto object-cover" data-testid="founder-image" />
               </div>
             </div>
             <div className="md:col-span-7">
